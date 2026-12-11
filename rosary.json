@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "oracoes": {
+    "sinalDaCruz": "Pelo sinal da Santa Cruz, livrai-nos, Deus, Nosso Senhor, dos nossos inimigos. Em nome do Pai e do Filho e do Espírito Santo. Amém.",
+    "oferecimento": "Divino Jesus, nós Vos oferecemos este rosário que vamos rezar, meditando nos mistérios da nossa Redenção. Concedei-nos, por intercessão da Virgem Maria, Mãe de Deus e nossa Mãe, as virtudes que nos são necessárias para bem rezá-lo e a graça de ganharmos as indulgências desta santa devoção. Oferecemos particularmente, em desagravo dos pecados cometidos contra o Santissimo Coração de Jesus e Imaculado Coração de Maria, pela paz do mundo, pela conversão dos pecadores, pelas almas do Purgatório, pelas intenções do Santo Padre, pelo aumento e santificação do Clero, pelo nosso vigário, pela santificação das famílias, pelas missões, pelos doentes, pelos agonizantes, por todos aqueles que pediram nossas orações, pelo nosso país e por todas as nossas intenções particulares.",
+    "credo": "Creio em Deus Pai todo-poderoso, Criador do céu e da terra. E em Jesus Cristo, seu único Filho, nosso Senhor, que foi concebido pelo poder do Espirito Santo, nasceu da Virgem Maria, padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado, desceu à mansão dos mortos, ressuscitou ao terceiro dia, subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne e na vida eterna. Amém.",
+    "paiNosso": "Pai-Nosso que estais nos céus, santificado seja vosso nome, venha a nós o vosso reino, seja feita a vossa vontade assim na terra como no céu. O pão nosso de cada dia nos dai hoje, perdoai-nos as nossas ofensas assim como nós perdoamos a quem nos tem ofendido, e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém.",
+    "aveMaria": "Ave Maria, cheia de graça, o Senhor é convosco, bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém.",
+    "gloria": "Glória ao Pai, e ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.",
+    "oracaoFatima": "Ó meu Jesus, perdoai-nos e livrai-nos do fogo do inferno; levai as almas todas para o Céu, principalmente as que mais precisarem.",
+    "agradecimento": "Infinitas graças vos damos, Soberana Rainha, pelos benefícios que todos os dias recebemos de vossas mãos liberais. Dignai-vos, agora e para sempre, tomar-nos debaixo de vosso poderoso amparo e para mais vos alegrar vos saudamos com uma Salve Rainha.",
+    "salveRainha": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, Salve! A vós bradamos, os degredados filhos de Eva, a vós suspiramos, gemendo e chorando neste vale de lágrimas! Eia, pois, Advogada nossa, esses vossos olhos misericordiosos a nós volvei, e depois deste desterro mostrai-nos Jesus, bendito fruto do vosso ventre! Ó clemente, ó piedosa, ó doce sempre Virgem Maria. Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém."
+  },
+  "misterios": {
+    "GOZOSOS": [
+      {
+        "title": "A Anunciação do Anjo à Nossa Senhora",
+        "meditation": "Naquele tempo, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da virgem era Maria.",
+        "petition": "Senhor, honramos a Vossa Encarnação no seio de Maria. Vos pedimos e à Mãe Santíssima, humildade e espírito de oração."
+      },
+      {
+        "title": "A Visitação de Nossa Senhora a Santa Isabel",
+        "meditation": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. Entrou na casa de Zacarias e cumprimentou Isabel. Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. Com um grande grito, exclamou: 'Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!'",
+        "petition": "Senhor, honramos a visitação de Vossa Mãe à prima Isabel. Vos pedimos e à Mãe Santíssima, a caridade para com o próximo."
+      },
+      {
+        "title": "O nascimento de Jesus no presépio de Belém",
+        "meditation": "Enquanto estavam em Belém, completaram-se os dias para o parto, e Maria deu à luz o seu filho primogênito. Ela o enfaixou e o colocou na manjedoura, pois não havia lugar para eles na hospedaria.",
+        "petition": "Senhor, honramos o Vosso nascimento. Vos pedimos e à Mãe Santíssima, o desapego dos bens terrenos e o amor à pobreza."
+      },
+      {
+        "title": "A Apresentação do Menino Jesus no Templo",
+        "meditation": "E quando se completaram os dias para a purificação, segundo a lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor, conforme está escrito na Lei do Senhor: 'Todo primogênito do sexo masculino deve ser consagrado ao Senhor.'",
+        "petition": "Senhor, honramos a Vossa apresentação no Templo. Vos pedimos e à Mãe Santíssima, que cada um de nós seja consagrado ao Pai Eterno."
+      },
+      {
+        "title": "O Encontro do Menino Jesus no Templo, entre os Doutores",
+        "meditation": "Três dias depois, o encontraram no Templo. Estava sentado no meio dos mestres, escutando e fazendo perguntas. Todos os que ouviam o menino estavam maravilhados com sua inteligência e suas respostas.",
+        "petition": "Senhor, honramos Vossa perda e o reencontro por Maria e José. Vos pedimos e à Mãe Santíssima, o amor à casa e às coisas do Pai."
+      }
+    ],
+    "LUMINOSOS": [
+      {
+        "title": "O Batismo de Jesus no Rio Jordão",
+        "meditation": "Depois de ser batizado, Jesus saiu logo da água e o céu se abriu. E ele viu o Espírito de Deus descer, como uma pomba, e vir sobre ele. E do céu veio uma voz que dizia: 'Este é meu filho amado; nele está o meu agrado'.",
+        "petition": "Senhor, honramos o vosso batismo por João. Vos pedimos e à Mãe Santíssima, a fidelidade às promessas do nosso batismo."
+      },
+      {
+        "title": "A Revelação de Jesus nas Bodas de Caná",
+        "meditation": "Faltando o vinho, a mãe de Jesus lhe disse: 'Eles não têm vinho!'. Sua mãe disse aos que estavam servindo: 'Fazei tudo o que ele vos disser!'.",
+        "petition": "Senhor, honramos o vosso milagre nas bodas de Caná, a pedido da Mãe Santíssima. Vos pedimos a confiança na oração de Maria e fé em Vosso poder Divino."
+      },
+      {
+        "title": "O Anúncio do Reino de Deus",
+        "meditation": "'Completou-se o tempo e o reino de Deus está próximo. Convertei-vos e crede na Boa Nova'.",
+        "petition": "Senhor, honramos o Vosso anúncio do Reino de Deus. Vos pedimos e à Mãe Santíssima, que todos se convertam e formem o povo de Deus, de que Vós sois o Bom Pastor."
+      },
+      {
+        "title": "A Transfiguração de Jesus no Monte Tabor",
+        "meditation": "E foi transfigurado diante deles: seu rosto brilhou como o sol e suas roupas ficaram brancas como a luz.",
+        "petition": "Senhor, honramos a Vossa transfiguração no Monte Tabor. Vos pedimos e à Mãe Santíssima, que aceitemos como Vós os sofrimentos e as cruzes, para glorificarmos convosco."
+      },
+      {
+        "title": "A Instituição da Eucaristia",
+        "meditation": "Enquanto estavam comendo, Jesus tomou o pão e pronunciou a benção, partiu-o, deu-o aos discípulos e disse: 'Tomai, comei, isto é o meu corpo'.",
+        "petition": "Senhor, Vos honramos pela Eucaristia. Vos pedimos e à Mãe Santíssima, um imenso amor à Missa e a Vossa presença no Sacrário."
+      }
+    ],
+    "DOLOROSOS": [
+      {
+        "title": "Oração e Agonia de Jesus no Jardim das Oliveiras",
+        "meditation": "Ele foi um pouco mais adiante, caiu com o rosto por terra e orou: 'Meu pai, se possível, que este cálice passe de mim. Contudo, não seja feito como eu quero, mas como tu queres'.",
+        "petition": "Senhor, Vos honramos pela Vossa agonia mortal. Vos pedimos e à Mãe Santíssima, sincero arrependimento de nossos pecados."
+      },
+      {
+        "title": "A Flagelação de Nosso Senhor Jesus Cristo",
+        "meditation": "Pilatos então, mandou açoitar Jesus. Os soldados trançaram uma coroa de espinhos, a puseram na cabeça de Jesus e o vestiram com um manto púrpura. Aproximaram-se dele e diziam: 'Viva o rei dos Judeus'; e batiam nele.",
+        "petition": "Senhor, Vos honramos pela Vossa sangrenta flagelação. Vos pedimos e à Mãe Santíssima, o espírito de penitência e sacrifício, e a mortificação dos sentidos."
+      },
+      {
+        "title": "A Coroação de espinhos",
+        "meditation": "Tiraram-lhe a roupa e o vestiram com um manto vermelho; depois trançaram uma coroa de espinhos, puseram-na em sua cabeça, e uma vara em sua mão direita. Então se ajoelharam diante de Jesus e zombavam, dizendo: 'Salve, rei dos judeus!'.",
+        "petition": "Senhor, Vos honramos pela Vossa humilhante coroação. Vos pedimos e à Mãe Santíssima, que renunciemos ao pecado."
+      },
+      {
+        "title": "Jesus a caminho do Calvário",
+        "meditation": "Os soldados obrigaram quem lá passava voltando do campo, Simão de Cirene, pai de Alexandre e de Rufo, a carregar a cruz. Levaram Jesus para o lugar chamado Gólgota (que quer dizer Calvário).",
+        "petition": "Senhor, honramos o carregamento sofrido da cruz. Vos pedimos e à Mãe Santíssima paciência para carregar as nossas cruzes."
+      },
+      {
+        "title": "A Crucificação e morte de Jesus",
+        "meditation": "Quando chegaram ao lugar chamado Calvário, ali crucificaram Jesus e os malfeitores. Jesus dizia: 'Pai, perdoa-lhes! Eles não sabem o que fazem!'. Jesus deu um forte grito: 'pai, em tuas mãos entrego meu espírito'. Dizendo isto, expirou.",
+        "petition": "Senhor, honramos a Vossa morte no Calvário. Vos pedimos e à Mãe Santíssima, a nossa conversão e de todos os pecadores."
+      }
+    ],
+    "GLORIOSOS": [
+      {
+        "title": "A Ressurreição de Jesus Cristo",
+        "meditation": "No primeiro dia da semana, bem de madrugada, as mulheres foram ao túmulo. Eles, porém, disseram-lhes: 'Por que procurais entre os mortos aquele que está vivo? Não está aqui. Ressuscitou!'.",
+        "petition": "Senhor, honramos a Vossa ressurreição gloriosa. Vos pedimos e à Mãe Santíssima, que amemos sempre mais a Vós e Vos sirvamos com fervor."
+      },
+      {
+        "title": "A Ascensão de Jesus ao Céu",
+        "meditation": "Depois de falar com os discípulos, o Senhor Jesus foi elevado ao céu e sentou-se à direita de Deus.",
+        "petition": "Senhor, honramos a Vossa triunfante ascensão. Vos pedimos e à Mãe Santíssima, um ardente desejo de alcançar o Paraíso."
+      },
+      {
+        "title": "A descida do Espírito Santo",
+        "meditation": "De repente, veio do céu um ruído como de um vento forte, que encheu toda a casa em que se encontravam. Então apareceram línguas como de fogo que se repartiram e pousaram sobre cada um deles. Todos ficaram cheios do Espírito Santo.",
+        "petition": "Senhor, honramos a descida do Espírito Santo sobre Maria e os apóstolos. Vos pedimos e à Mãe Santíssima, a descida do Espírito Santo em nossas almas."
+      },
+      {
+        "title": "A Assunção de Nossa Senhora ao Céu",
+        "meditation": "Todas as gerações, de agora em diante, me chamarão feliz, porque o Poderoso fez para mim coisas grandiosas.",
+        "petition": "Senhor, honramos a gloriosa Assunção de Vossa Mãe ao céu. Vos pedimos que concedei-nos a graça do verdadeiro amor e devoção a Maria."
+      },
+      {
+        "title": "A Coroação de Nossa Senhora",
+        "meditation": "Então apareceu no céu um grande sinal: uma mulher vestida com o sol, tendo a lua debaixo dos pés e, sobre a cabeça, uma coroa de doze estrelas.",
+        "petition": "Senhor, honramos a coroação de Maria. Vos pedimos a perseverança na graça e a coroa da glória eterna."
+      }
+    ]
+  }
+}
